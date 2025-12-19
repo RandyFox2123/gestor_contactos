@@ -1,0 +1,317 @@
+
+
+
+body{
+    background-color: #c1e6db;
+}
+
+.login_tarjeta {
+    /*background-color: rgba(6, 39, 41, 0.952);Verde*/
+    /* border: 2px solid rgb(127, 191, 252);*/
+    /*color: rgb(174, 216, 255);*/
+    background-color:rgba(143, 135, 86, 0.774);
+    color: rgb(12, 34, 31);
+    border: 2px solid rgb(248, 213, 136);
+
+    margin: 20px auto 10px auto;
+
+    border-radius: 50px;
+    width:25%;
+    height: auto;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.crear_usuario_tarjeta{
+    /*background-color: rgba(6, 39, 41, 0.952);Verde*/
+    /* border: 2px solid rgb(127, 191, 252);*/
+    /*color: rgb(174, 216, 255);*/
+    background-color:rgba(143, 135, 86, 0.774);
+    color: rgb(12, 34, 31);
+    border: 2px solid rgb(248, 213, 136);
+
+    border-radius: 50px;
+    width:40%;
+    height: auto;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.icono_login {
+    width: 70%;
+    height: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    /*border: 3px solid rgb(255, 248, 157);*/
+    border-radius: 100px;
+}
+.icono_crear_perfil{
+    width: 40%;
+    height: 30%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.texto_ingresar{
+    font-size: 30px;
+    margin: 0px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(58, 59, 45);
+}
+
+.texto_crear_perfil{
+    color: rgb(50, 51, 41);
+    margin: 0px;
+    text-align: center;
+    background-color: rgba(218, 218, 186, 0.671);
+    padding: 5px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-style: italic;
+
+}
+.texto_login{
+    margin: 5px auto;
+}
+
+.cont_campo_form_login{
+    width: 100%;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: left;
+}
+
+.parrafo_campo{
+    text-align: left;
+    width: 100%;
+    margin: 2px auto;
+    margin-bottom: 5px;
+    color: white;
+}
+
+.campo_form_login{
+    /*
+    border: 2px solid rgb(177, 226, 228);
+    background-color: #d6fff7;
+    box-shadow: 0 0 5px #9be6d8;
+    box-shadow: 0 0 5px #9be6d8;
+    */
+    width: 100%;
+    height: 33px;
+    border: 2px solid rgb(183, 207, 187);
+    background-color: #ebf7f1;
+    box-shadow: 0 0 5px #95bd9c;
+    border-radius: 10px;
+    color: rgb(4, 66, 61);
+    font-size: 17px;
+}
+
+.campo_form_login:focus{
+    /*
+    border: 2px solid rgb(132, 224, 212);
+    outline: none; 
+    box-shadow: 0px 0px 15px #98ffcf; 
+    background-color: #d6fff7;
+    */
+    border: 2px solid rgb(170, 212, 181);
+    outline: none;
+    box-shadow: 0px 0px 7px #98ffcf;
+    background-color: #dafaea;
+    transition-duration: 0.6s;
+}
+
+.campo_form_login::selection{
+    /*Este lo usamos para el color de fondo del texto seleccionado*/
+    background-color: rgba(50, 170, 134, 0.37); 
+    /*Este lo usamos para el color del texto selecionado*/
+    color: inherit; 
+}
+
+.caja_botones{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    width: 90%;
+    height: auto;
+}
+
+.caja_botones{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    height: auto;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+
+.boton_volver{
+    background-color: #ce362c;
+    border: 2px solid rgb(241, 99, 74);
+    color: white;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 5px;
+    padding: 2px 5px;
+    width: 100%;
+}
+.boton_volver:hover{
+    background-color:#e42525;
+    transition-duration: 0.4s;
+    box-shadow: 0px 0px 10px 4px #e42525;
+    border: 2px solid #e42525;
+    transition-duration: 0.4s;
+}
+
+
+.boton_ingresar{
+    background-color: rgb(69, 228, 64);
+    border: 2px solid green;
+    color: rgb(5, 26, 37);
+    cursor: pointer;
+    border-radius: 5px;
+    padding: 4px 20px;
+    width: 100%;
+    font-size: 17px;
+    text-align: center;
+}
+.boton_ingresar:hover{
+    background-color: rgb(108, 248, 43);
+    transition-duration: 0.4s;
+    box-shadow: 0px 0px 10px 4px rgb(121, 255, 59);
+    border: 2px solid rgb(121, 255, 59);
+    transition-duration: 0.4s;
+}
+
+
+.contendor_mensaje_validacion{
+    margin: 0px;
+    border: 1px solid red;
+    background-color: rgb(255, 196, 196);
+    box-shadow: 0px 0px 10px 4px rgb(255, 59, 59);
+    text-align: center;
+    width: 90%;
+    border-radius: 10px;
+    padding: 2px;
+    list-style: url(/static/img/icono_atencion.png);
+}
+
+.parrafo_mensaje_validacion{
+    text-align: center;
+    color: rgb(134, 8, 8);
+    font-style: oblique;
+    margin: 0px;
+}
+
+.cont_icono_atencion{
+    width: 100%;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+ .p_atencion {
+     color: rgb(134, 8, 8);
+     font-weight: bold;
+     width: auto;
+     margin: 2px;
+ }
+
+
+ .ojo_campo_contrasena{
+     display: flex;
+     flex-direction: row;
+     justify-content: center;
+     background-color: rgba(177, 226, 228, 0.158);
+     border-radius: 50px;
+
+     padding: 0px;
+     height: 33.5px;
+     align-items: center;
+
+     position: absolute;
+     z-index: 2;
+     cursor: pointer;
+ }
+
+ .contenedor_campo2{
+     width: 100%;
+     display: flex;
+     flex-direction: row-reverse;
+     align-items: center;
+ }
+
+
+.cont_crear_perifl{
+    background-color:rgba(143, 135, 86, 0.774);
+    color: rgb(12, 34, 31);
+    border: 2px solid rgb(248, 213, 136);
+    border-radius: 50px;
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 10px;
+}
+
+.cont_info1{
+    background-color:rgba(255, 253, 240, 0.897);
+    color: rgb(12, 34, 31);
+    border: 2px solid rgb(107, 91, 55);
+    border-radius: 50px;
+    width: 40%;
+    height: 100%;
+    text-align: center;
+    padding: 15px;
+    
+}
+
+.text_nuevo_usuario{
+    color: #fff5b5;
+    font-weight: bold;
+    font-size: 20px;
+    margin: 4px;
+}
+
+.caja_botones2{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+    width: 60%;
+    height: auto;
+}
+

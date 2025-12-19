@@ -1,0 +1,150 @@
+
+
+
+.filtros{
+    background-color:rgba(223, 213, 152, 0.774);
+    border: 3px groove rgb(248, 213, 136);
+    border-radius: 20px;
+    padding: 3px 20px;
+    width: 400px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    align-items: center;
+    justify-content: center;
+}
+
+.campo_filtro{
+    background-color:rgba(255, 250, 214, 0.836);
+    color: rgb(12, 34, 31);
+    border: 3px groove rgb(202, 182, 140);
+    padding: 3px;
+    border-radius: 10px;
+    outline: none;
+    cursor: pointer;
+}
+.campo_filtro:hover{
+    background-color:rgba(255, 253, 234, 0.836);
+    transition-duration: 0.4s;
+    box-shadow: 0px 0px 10px 4px rgb(213, 218, 153);
+    border: 3px groove rgb(252, 251, 200);
+}
+
+.btn_filtro{
+    background-color: rgb(255, 167, 67);
+    color: white;
+    border: 2px solid rgb(197, 119, 56);
+}
+
+
+
+.titulo_principal_contactos{
+    text-align: center;
+    margin: 5px;
+}
+
+.paleta_contactos{
+    padding: 10px;
+    width: auto;
+    max-width: 80%;
+    margin: 1px  auto 2px auto;
+
+    background-color:rgba(223, 213, 152, 0.774);
+    border: 3px groove rgb(248, 213, 136);
+    border-radius: 10px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.contenedor_contacto{
+    background-color:rgb(255, 249, 193);
+    border: 3px groove rgb(248, 213, 136);
+    padding: 5px;
+    border-radius: 10px;
+
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.btn_ver, .btn_editar, .btn_borrar, .btn_filtro{
+    padding: 3px;
+    text-decoration: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.btn_ver:hover, .btn_editar:hover, .btn_borrar:hover, .btn_filtro:hover{
+    transition-duration: 0.6s;
+}
+
+.btn_ver{
+    background-color: rgb(89, 89, 226);
+    color: white;
+    border: 2px solid rgb(58, 56, 145);
+}
+.btn_ver:hover{
+    background-color:rgba(61, 97, 255, 0.836);
+    box-shadow: 0px 0px 10px 4px rgb(94, 164, 255);
+    border: 2px groove rgb(128, 187, 255);
+}
+
+.btn_editar{
+    background-color: rgb(226, 201, 89);
+    color: white;
+    border: 2px solid rgb(145, 144, 56);
+}
+.btn_editar:hover{
+    background-color:rgba(236, 255, 61, 0.836);
+    box-shadow: 0px 0px 10px 4px rgb(239, 255, 94);
+    border: 2px groove rgb(253, 255, 128);
+    color: black;
+}
+
+
+.btn_borrar{
+    background-color: rgb(226, 89, 89);
+    color: white;
+    font-size: 16px;
+    border: 2px solid rgb(255, 142, 151);
+}
+.btn_borrar:hover{
+    background-color:rgba(255, 61, 103, 0.836);
+    box-shadow: 0px 0px 10px 4px rgb(255, 94, 148);
+    border: 2px groove rgb(255, 128, 170);
+}
+
+
+.resaltado{
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.info_contacto{
+    max-width: 200px;
+    white-space: nowrap; 
+    overflow: hidden; 
+    text-overflow: ellipsis; 
+}
+
+
+
+.paginacion{
+    background-color:rgba(223, 213, 152, 0.774);
+    border: 3px groove rgb(248, 213, 136);
+    border-radius: 20px;
+    width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 5px;
+    text-align: center;
+    margin-bottom: 20px;
+}

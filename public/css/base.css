@@ -1,0 +1,140 @@
+
+
+*{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(7, 44, 61);
+}    
+
+a{
+    text-decoration: none;
+}
+
+body{
+    margin: 0px;
+    background-color: rgb(215, 231, 236);
+    background-image: url(../img/fondo1.webp);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-attachment:fixed;
+}
+
+
+.header_base2{
+    background-color: rgba(10, 9, 1, 0.486);
+    width: 100%;
+    height: 90px;
+    padding: 5px;
+    margin-bottom: 10px;
+
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.titulo_principal_header_base2{
+    margin: 0px;
+    color: rgb(223, 237, 255);
+    font-weight: bold;
+    font-style: italic;
+}
+
+.icono_header_base2{
+    width: 20%;
+    height: 80%;
+}
+
+.navegacion_base2{
+    width: auto;
+    padding: 2px 10px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+}
+
+.link_header_navegacion_base2{
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    font-style: italic;
+    text-decoration: none;
+    cursor: pointer;
+
+}
+.link_header_navegacion_base2:hover{
+    color: rgb(255, 253, 150);
+    transition-duration: 0.6s;
+}
+
+.caja_contenido1_base2{
+    width: 30%;
+    padding: 2px 3px;
+    background-color: rgba(100, 94, 46, 0.425);
+    border-radius: 120px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    padding: 5px 25px;
+}
+
+.texto_nombre_usuario{
+    color: rgb(251, 255, 201);
+}
+
+
+
+.mensaje_error{
+    background-color: rgb(255, 159, 159);
+    color: red;
+    width: 90%;
+    padding: 2px;
+    border-radius: 5px;
+    border: 1px groove rgb(231, 59, 59);
+    box-shadow: 0px 0px 50px 10px rgb(231, 59, 59);
+    text-align: center;
+}
+.text_error{
+    margin: 0px;
+}
+
+
+
+.boton1, .boton2{
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 5px;
+    padding: 4px 5px;
+    width: auto;
+}
+
+.boton1{
+    background-color: #ce362c;
+    border: 2px solid rgb(241, 99, 74);
+    color: white;
+}
+.boton1:hover{
+    background-color:#e42525;
+    box-shadow: 0px 0px 10px 4px #e42525;
+    border: 2px solid #e42525;
+    transition-duration: 0.4s;
+}
+
+
+.boton2{
+    background-color: rgb(69, 228, 64);
+    border: 2px solid green;
+    color: rgb(5, 26, 37);
+    font-size: 16px;
+}
+.boton2:hover{
+    background-color: rgb(108, 248, 43);
+    transition-duration: 0.4s;
+    box-shadow: 0px 0px 10px 4px rgb(121, 255, 59);
+    border: 2px solid rgb(121, 255, 59);
+}

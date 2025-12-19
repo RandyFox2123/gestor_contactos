@@ -1,0 +1,79 @@
+
+
+.formulario{
+    background-color:rgba(223, 213, 152, 0.774);
+    color: rgb(12, 34, 31);
+    border: 3px groove rgb(248, 213, 136);
+    padding: 10px;
+    border-radius: 20px;
+
+    width: 40%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 15px;
+
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+
+.contenedor_campos_form{
+    width: 95%;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.campo_form{
+    background-color:rgba(255, 250, 214, 0.836);
+    color: rgb(12, 34, 31);
+    border: 3px groove rgb(202, 182, 140);
+    border-radius: 5px;
+    padding: 6px;
+    outline: none;
+}
+.campo_form:hover, .textarea_form:hover{
+    background-color:rgba(255, 253, 234, 0.836);
+    transition-duration: 0.4s;
+    box-shadow: 0px 0px 10px 4px rgb(213, 218, 153);
+    border: 3px groove rgb(252, 251, 200);
+}
+
+.textarea_form{
+    background-color:rgba(255, 250, 214, 0.836);
+    color: rgb(12, 34, 31);
+    border: 3px groove rgb(202, 182, 140);
+    border-radius: 5px;
+    padding: 4px;
+    outline: none;
+}
+
+.icono{
+    width: 200px;
+    height: 180px;
+}
+
+.contenedor_elements_form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.titulo_form{
+    margin: 2px;
+    text-align: center;
+}
+
+
+.cont_botones{
+    width: 90%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: space-around;
+}
